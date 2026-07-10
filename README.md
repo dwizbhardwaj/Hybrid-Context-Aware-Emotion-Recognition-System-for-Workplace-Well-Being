@@ -73,4 +73,7 @@ Next recommended steps
 - Run the smoke test and validate responses.
 - Wire emotion outputs into product pages (I added a Dashboard link to the test tool already).
 - Optionally add automated CI tests to run the smoke test in a reproducible environment.
+## Contributors
+
+- Sittul Mishra - AI Model Integration & Development
 # Hybrid-Context-Aware-Emotion-Recognition-System-for-Workplace-Well-Being
